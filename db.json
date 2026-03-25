@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "fullName": "jasla",
+      "email": "jaslaedakkodan@gmail.com",
+      "password": "SmFzbGFAMjAwNA==",
+      "createdAt": "2026-03-25T04:47:50.904Z",
+      "id": "dLjzxINy9FQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
